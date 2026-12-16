@@ -19,6 +19,7 @@
 我最初预测实际速度为 200 tokens/s，但最终测得的稳定生成速度约为 285 tokens/s。
 
 随后，我逐步增加并发数量，得到了以下实验结果：
+<img width="1180" height="689" alt="image" src="https://github.com/user-attachments/assets/1e3d4adf-692f-47a5-8360-b5ae7b5201af" />
 
 | 并发数量 | 整体吞吐量（tokens/s） | 单用户速度估算（tokens/s） | CUDA Graph |
 | ---: | ---: | ---: | --- |
